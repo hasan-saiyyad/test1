@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PDF with New Tab Redirect</title>
+  <meta charset="UTF-8" />
+  <script>
+    // Open new tab after 5000 ms (5 seconds)
+    setTimeout(() => {
+      window.open("https://youtube.com", "_blank");
+    }, 5000);
+  </script>
+</head>
+<body>
+  <h2>Your PDF will open below.</h2>
+  <embed src="yourfile.pdf" type="application/pdf" width="100%" height="600px" />
+  <p>A new page will open in a new tab shortly...</p>
+</body>
+</html>
